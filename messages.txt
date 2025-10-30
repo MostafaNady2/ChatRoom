@@ -1,0 +1,19 @@
+[2025-10-27 22:05:39] mostafa: 🟢 mostafa has joined the chat!
+[2025-10-27 22:05:48] ali: 🟢 ali has joined the chat!
+[2025-10-27 22:05:52] mostafa: 💬 mostafa: hi
+[2025-10-27 22:06:14] ali: 💬 ali: hello mostafa
+[2025-10-27 22:06:24] mostafa: 💬 mostafa: how are you 
+[2025-10-27 22:06:32] ali: 💬 ali: i am fine
+[2025-10-27 22:06:38] mostafa: 💬 mostafa: do you love java ?
+[2025-10-27 22:06:43] ali: 💬 ali: of course
+[2025-10-27 22:06:52] mostafa: 💬 mostafa: i am also
+[2025-10-27 22:07:05] mostafa: 💬 mostafa: what did you finish in it ?
+[2025-10-27 22:07:19] ali: 💬 ali: i built simple chat app
+[2025-10-27 22:07:27] mostafa: 💬 mostafa: very good 
+[2025-10-27 22:07:31] ali: 💬 ali: thanks
+[2025-10-27 22:08:00] mostafa: 💬 mostafa: let us exit
+[2025-10-27 22:08:08] ali: 💬 ali: let's go
+[2025-10-27 22:08:13] mostafa: 💬 mostafa: goodbye
+[2025-10-27 22:08:16] mostafa: 🔴 mostafa has left the chat.
+[2025-10-27 22:08:23] ali: 💬 ali: bye
+[2025-10-27 22:08:25] ali: 🔴 ali has left the chat.
